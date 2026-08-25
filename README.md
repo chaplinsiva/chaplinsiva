@@ -68,20 +68,18 @@ Fast, minimalist productivity and checklist application with modern animations a
 
 ### 📊 GitHub Activity & Streak
 
-<p align="center">
-  <a href="https://github.com/chaplinsiva">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=chaplinsiva&theme=tokyonight&hide_border=true&border_radius=10&background=0D1117&ring=38BDF8&fire=F59E0B&currStreakLabel=38BDF8" alt="GitHub Streak" width="95%" />
-  </a>
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=chaplinsiva&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10&title_color=38BDF8&icon_color=38BDF8&text_color=94A3B8&bg_color=0D1117" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chaplinsiva&layout=compact&theme=tokyonight&hide_border=true&border_radius=10&title_color=38BDF8&text_color=94A3B8&bg_color=0D1117" alt="Top Languages" width="46%" />
-</p>
+[![Siva's GitHub Streak](https://streak-stats.demolab.com?user=chaplinsiva&theme=tokyonight&hide_border=true&border_radius=8&background=0D1117&ring=38BDF8&fire=F59E0B&currStreakLabel=38BDF8)](https://github.com/chaplinsiva)
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=chaplinsiva&theme=react-dark&hide_border=true&border_radius=10&bg_color=0D1117&color=38BDF8&line=38BDF8&point=F59E0B&area=true" alt="Contribution Graph" width="95%" />
-</p>
+</div>
+
+<div align="center">
+
+[![Siva's GitHub Stats](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=chaplinsiva&show_icons=true&theme=tokyonight&hide_border=true&border_radius=8&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=94A3B8)](https://github.com/chaplinsiva)
+[![Top Languages](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=chaplinsiva&layout=compact&theme=tokyonight&hide_border=true&border_radius=8&bg_color=0D1117&title_color=38BDF8&text_color=94A3B8)](https://github.com/chaplinsiva)
+
+</div>
 
 ---
 
